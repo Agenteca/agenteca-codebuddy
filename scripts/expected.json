@@ -1,0 +1,13 @@
+{
+  "name": "agenteca",
+  "tool": "codebuddy",
+  "skills": "skills",
+  "manifests": [
+    ".codebuddy-plugin/plugin.json"
+  ],
+  "marketplace": ".codebuddy-plugin/marketplace.json",
+  "mcp": [
+    "mcp.json",
+    "url"
+  ]
+}
